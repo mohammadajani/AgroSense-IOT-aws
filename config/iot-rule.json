@@ -1,0 +1,12 @@
+{
+  "sql": "SELECT sentAt, temperatureC, soilMoisturePct, humidityPct, topic(2) AS farmId, topic(3) AS deviceId, timestamp() AS receivedAtMs FROM 'agrosense/+/+/telemetry'",
+  "awsIotSqlVersion": "2016-03-23",
+  "ruleDisabled": false,
+  "actions": [
+    {
+      "lambda": {
+        "functionArn": "arn:aws:lambda:ap-southeast-2:ACCOUNT_ID:function:AgroSenseIngest"
+      }
+    }
+  ]
+}

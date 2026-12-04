@@ -1,0 +1,6 @@
+[
+  {"farmId":"farm01","deviceId":"sensor01","sentAt":"2026-12-04T09:00:00.000Z","temperatureC":28.4,"soilMoisturePct":32.1,"humidityPct":64.2},
+  {"farmId":"farm02","deviceId":"sensor01","sentAt":"2026-12-04T09:00:00.000Z","temperatureC":30.2,"soilMoisturePct":22.8,"humidityPct":58.0},
+  {"farmId":"farm01","deviceId":"sensor01","sentAt":"2026-12-04T09:00:30.000Z","temperatureC":28.6,"soilMoisturePct":31.8,"humidityPct":63.9},
+  {"farmId":"farm02","deviceId":"sensor01","sentAt":"2026-12-04T09:00:30.000Z","temperatureC":30.4,"soilMoisturePct":22.4,"humidityPct":57.7}
+]

@@ -1,0 +1,406 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 9 0 R ]
+>>
+endobj
+4 0 obj
+<<
+/Length 6730
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 25 Tf 30 TL ET
+.078431 .168627 .227451 rg
+BT 1 0 0 1 38 548 Tm (AgroSense cloud network architecture) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 39 525 Tm (Module 5  /  Network and IoT Solution) Tj T* ET
+.917647 .960784 .952941 rg
+n
+50 170 m
+198 170 l
+205.1864 170 211 175.8136 211 183 c
+211 481 l
+211 488.1864 205.1864 494 198 494 c
+50 494 l
+42.8136 494 37 488.1864 37 481 c
+37 183 l
+37 175.8136 42.8136 170 50 170 c
+h
+f*
+.945098 .964706 .980392 rg
+n
+265 170 m
+792 170 l
+799.1864 170 805 175.8136 805 183 c
+805 481 l
+805 488.1864 799.1864 494 792 494 c
+265 494 l
+257.8136 494 252 488.1864 252 481 c
+252 183 l
+252 175.8136 257.8136 170 265 170 c
+h
+f*
+BT /F2 10 Tf 12 TL ET
+.070588 .403922 .388235 rg
+BT 1 0 0 1 49 472 Tm (FARM SIMULATION) Tj T* ET
+BT /F2 10 Tf 12 TL ET
+.070588 .403922 .388235 rg
+BT 1 0 0 1 266 472 Tm (AWS  /  ASIA PACIFIC \(SYDNEY\)  /  ap-southeast-2) Tj T* ET
+1 1 1 rg
+.737255 .803922 .827451 RG
+n
+59 354 m
+189 354 l
+194.528 354 199 358.472 199 364 c
+199 430 l
+199 435.528 194.528 440 189 440 c
+59 440 l
+53.472 440 49 435.528 49 430 c
+49 364 l
+49 358.472 53.472 354 59 354 c
+h
+B*
+BT /F2 11 Tf 13.2 TL ET
+.078431 .168627 .227451 rg
+BT 1 0 0 1 62 418 Tm (Farm 01) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 62 399 Tm (Simulated sensors) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 62 385 Tm (Node-RED gateway) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 62 371 Tm (farm01-sensor01) Tj T* ET
+1 1 1 rg
+.737255 .803922 .827451 RG
+n
+59 225 m
+189 225 l
+194.528 225 199 229.472 199 235 c
+199 301 l
+199 306.528 194.528 311 189 311 c
+59 311 l
+53.472 311 49 306.528 49 301 c
+49 235 l
+49 229.472 53.472 225 59 225 c
+h
+B*
+BT /F2 11 Tf 13.2 TL ET
+.078431 .168627 .227451 rg
+BT 1 0 0 1 62 289 Tm (Farm 02) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 62 270 Tm (Simulated sensors) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 62 256 Tm (Node-RED gateway) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 62 242 Tm (farm02-sensor01) Tj T* ET
+1 1 1 rg
+.737255 .803922 .827451 RG
+n
+275 286 m
+384 286 l
+389.528 286 394 290.472 394 296 c
+394 380 l
+394 385.528 389.528 390 384 390 c
+275 390 l
+269.472 390 265 385.528 265 380 c
+265 296 l
+265 290.472 269.472 286 275 286 c
+h
+B*
+BT /F2 11 Tf 13.2 TL ET
+.078431 .168627 .227451 rg
+BT 1 0 0 1 278 368 Tm (AWS IoT Core) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 278 349 Tm (Managed MQTT broker) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 278 335 Tm (X.509 device identity) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 278 321 Tm (AgroSenseTelemetry rule) Tj T* ET
+1 1 1 rg
+.737255 .803922 .827451 RG
+n
+433 286 m
+558 286 l
+563.528 286 568 290.472 568 296 c
+568 380 l
+568 385.528 563.528 390 558 390 c
+433 390 l
+427.472 390 423 385.528 423 380 c
+423 296 l
+423 290.472 427.472 286 433 286 c
+h
+B*
+BT /F2 11 Tf 13.2 TL ET
+.078431 .168627 .227451 rg
+BT 1 0 0 1 436 368 Tm (Lambda) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 436 349 Tm (AgroSenseIngest) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 436 335 Tm (Validate readings) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 436 321 Tm (Calculate latency) Tj T* ET
+1 1 1 rg
+.737255 .803922 .827451 RG
+n
+607 366 m
+779 366 l
+784.528 366 789 370.472 789 376 c
+789 438 l
+789 443.528 784.528 448 779 448 c
+607 448 l
+601.472 448 597 443.528 597 438 c
+597 376 l
+597 370.472 601.472 366 607 366 c
+h
+B*
+BT /F2 11 Tf 13.2 TL ET
+.078431 .168627 .227451 rg
+BT 1 0 0 1 610 426 Tm (DynamoDB) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 610 407 Tm (AgroSenseReadings) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 610 393 Tm (deviceKey + sentAt) Tj T* ET
+1 1 1 rg
+.737255 .803922 .827451 RG
+n
+607 253 m
+779 253 l
+784.528 253 789 257.472 789 263 c
+789 325 l
+789 330.528 784.528 335 779 335 c
+607 335 l
+601.472 335 597 330.528 597 325 c
+597 263 l
+597 257.472 601.472 253 607 253 c
+h
+B*
+BT /F2 11 Tf 13.2 TL ET
+.078431 .168627 .227451 rg
+BT 1 0 0 1 610 313 Tm (CloudWatch metrics and logs) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 610 294 Tm (AgroSense metric namespace) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 610 280 Tm (Farm and Device dimensions) Tj T* ET
+1 1 1 rg
+.737255 .803922 .827451 RG
+n
+607 185 m
+779 185 l
+784.528 185 789 189.472 789 195 c
+789 224 l
+789 229.528 784.528 234 779 234 c
+607 234 l
+601.472 234 597 229.528 597 224 c
+597 195 l
+597 189.472 601.472 185 607 185 c
+h
+B*
+BT /F2 11 Tf 13.2 TL ET
+.078431 .168627 .227451 rg
+BT 1 0 0 1 610 212 Tm (CloudWatch dashboard) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 610 193 Tm (AgroSense-Live) Tj T* ET
+.070588 .403922 .388235 RG
+.070588 .403922 .388235 rg
+1.6 w
+n 199 385 m 265 350 l S
+n 265 350 m 256.2925 350.6559 l 259.5721 356.8401 l h
+f*
+.070588 .403922 .388235 RG
+.070588 .403922 .388235 rg
+1.6 w
+n 199 270 m 265 320 l S
+n 265 320 m 260.7368 312.3793 l 256.5098 317.959 l h
+f*
+.070588 .403922 .388235 RG
+.070588 .403922 .388235 rg
+1.6 w
+n 394 338 m 423 338 l S
+n 423 338 m 415 334.5 l 415 341.5 l h
+f*
+.070588 .403922 .388235 RG
+.070588 .403922 .388235 rg
+1.6 w
+n 568 352 m 597 402 l S
+n 597 402 m 596.0139 393.3237 l 589.9586 396.8358 l h
+f*
+.070588 .403922 .388235 RG
+.070588 .403922 .388235 rg
+1.6 w
+n 568 321 m 597 294 l S
+n 597 294 m 588.7599 296.8897 l 593.5298 302.013 l h
+f*
+.070588 .403922 .388235 RG
+.070588 .403922 .388235 rg
+1.6 w
+n 693 253 m 693 234 l S
+n 693 234 m 689.5 242 l 696.5 242 l h
+f*
+BT /F2 11 Tf 13.2 TL ET
+.070588 .403922 .388235 rg
+BT 1 0 0 1 39 133 Tm (Device transport) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 39 115 Tm (MQTT over mutually authenticated TLS, port 8883, QoS 1. The gateway initiates the connection.) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+.070588 .403922 .388235 rg
+BT 1 0 0 1 39 92 Tm (Routing) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 39 74 Tm (agrosense/{farmId}/{deviceId}/telemetry  ->  IoT rule  ->  Lambda  ->  DynamoDB and CloudWatch) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.258824 .352941 .407843 rg
+BT 1 0 0 1 39 38 Tm (AgroSense Ltd.  /  Two-farm prototype) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 841.8898 595.2756 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.078431 0.168627 0.227451 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 550 548 Tm
+(Mohammad husain ajani) Tj
+T*
+ET
+0.070588 0.403922 0.388235 rg
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 550 532 Tm
+(github\056com\057mohammadajani) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220261204131039\05305\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261204131039\05305\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (AgroSense \174 Cloud network architecture)
+/Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 550 530 662 542 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057mohammadajani)
+>>
+/P 3 0 R
+>>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000359 00000 n 
+0000007141 00000 n 
+0000007182 00000 n 
+0000007289 00000 n 
+0000007401 00000 n 
+0000007723 00000 n 
+trailer
+<<
+/Size 10
+/Root 1 0 R
+/Info 8 0 R
+/ID [ <6b57aeac2e87b206f3fa2418628fab3a> <6b57aeac2e87b206f3fa2418628fab3a> ]
+>>
+startxref
+7897
+%%EOF

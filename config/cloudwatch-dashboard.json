@@ -1,0 +1,227 @@
+{
+  "start": "-PT30M",
+  "periodOverride": "inherit",
+  "widgets": [
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 0,
+      "width": 12,
+      "height": 5,
+      "properties": {
+        "title": "Temperature (°C)",
+        "view": "timeSeries",
+        "region": "ap-southeast-2",
+        "stat": "Average",
+        "period": 60,
+        "legend": {
+          "position": "bottom"
+        },
+        "metrics": [
+          [
+            "AgroSense",
+            "temperatureC",
+            "Farm",
+            "farm01",
+            "Device",
+            "sensor01",
+            {
+              "label": "Farm 01",
+              "color": "#1f77b4"
+            }
+          ],
+          [
+            "AgroSense",
+            "temperatureC",
+            "Farm",
+            "farm02",
+            "Device",
+            "sensor01",
+            {
+              "label": "Farm 02",
+              "color": "#2ca02c"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 0,
+      "width": 12,
+      "height": 5,
+      "properties": {
+        "title": "Soil moisture (%)",
+        "view": "timeSeries",
+        "region": "ap-southeast-2",
+        "stat": "Average",
+        "period": 60,
+        "legend": {
+          "position": "bottom"
+        },
+        "metrics": [
+          [
+            "AgroSense",
+            "soilMoisturePct",
+            "Farm",
+            "farm01",
+            "Device",
+            "sensor01",
+            {
+              "label": "Farm 01",
+              "color": "#1f77b4"
+            }
+          ],
+          [
+            "AgroSense",
+            "soilMoisturePct",
+            "Farm",
+            "farm02",
+            "Device",
+            "sensor01",
+            {
+              "label": "Farm 02",
+              "color": "#2ca02c"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 5,
+      "width": 12,
+      "height": 5,
+      "properties": {
+        "title": "Relative humidity (%)",
+        "view": "timeSeries",
+        "region": "ap-southeast-2",
+        "stat": "Average",
+        "period": 60,
+        "legend": {
+          "position": "bottom"
+        },
+        "metrics": [
+          [
+            "AgroSense",
+            "humidityPct",
+            "Farm",
+            "farm01",
+            "Device",
+            "sensor01",
+            {
+              "label": "Farm 01",
+              "color": "#1f77b4"
+            }
+          ],
+          [
+            "AgroSense",
+            "humidityPct",
+            "Farm",
+            "farm02",
+            "Device",
+            "sensor01",
+            {
+              "label": "Farm 02",
+              "color": "#2ca02c"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 5,
+      "width": 12,
+      "height": 5,
+      "properties": {
+        "title": "Ingestion latency (ms)",
+        "view": "timeSeries",
+        "region": "ap-southeast-2",
+        "stat": "Average",
+        "period": 60,
+        "legend": {
+          "position": "bottom"
+        },
+        "metrics": [
+          [
+            "AgroSense",
+            "IngestionLatencyMs",
+            "Farm",
+            "farm01",
+            "Device",
+            "sensor01",
+            {
+              "label": "Farm 01",
+              "color": "#1f77b4"
+            }
+          ],
+          [
+            "AgroSense",
+            "IngestionLatencyMs",
+            "Farm",
+            "farm02",
+            "Device",
+            "sensor01",
+            {
+              "label": "Farm 02",
+              "color": "#2ca02c"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 10,
+      "width": 24,
+      "height": 4,
+      "properties": {
+        "title": "Reporting status · readings per minute",
+        "view": "timeSeries",
+        "region": "ap-southeast-2",
+        "stat": "Sum",
+        "period": 60,
+        "legend": {
+          "position": "bottom"
+        },
+        "metrics": [
+          [
+            "AgroSense",
+            "ReadingsReceived",
+            "Farm",
+            "farm01",
+            "Device",
+            "sensor01",
+            {
+              "label": "Farm 01",
+              "color": "#1f77b4"
+            }
+          ],
+          [
+            "AgroSense",
+            "ReadingsReceived",
+            "Farm",
+            "farm02",
+            "Device",
+            "sensor01",
+            {
+              "label": "Farm 02",
+              "color": "#2ca02c"
+            }
+          ]
+        ],
+        "yAxis": {
+          "left": {
+            "min": 0,
+            "label": "Readings/min"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+[
+  {
+    "id": "agrosense",
+    "type": "tab",
+    "label": "AgroSense"
+  },
+  {
+    "id": "farm01-inject",
+    "type": "inject",
+    "z": "agrosense",
+    "name": "farm01 every 30 s",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "30",
+    "once": false,
+    "payloadType": "date",
+    "x": 160,
+    "y": 100,
+    "wires": [
+      [
+        "farm01-payload"
+      ]
+    ]
+  },
+  {
+    "id": "farm01-payload",
+    "type": "function",
+    "z": "agrosense",
+    "name": "Generate sensor reading",
+    "func": "msg.topic = \"agrosense/farm01/sensor01/telemetry\";\nmsg.payload = JSON.stringify({\n    sentAt: new Date().toISOString(),\n    temperatureC: Number((25 + Math.random() * 8).toFixed(1)),\n    soilMoisturePct: Number((20 + Math.random() * 20).toFixed(1)),\n    humidityPct: Number((50 + Math.random() * 25).toFixed(1))\n});\nreturn msg;",
+    "outputs": 1,
+    "x": 390,
+    "y": 100,
+    "wires": [
+      [
+        "farm01-mqtt",
+        "telemetry-debug"
+      ]
+    ]
+  },
+  {
+    "id": "farm01-mqtt",
+    "type": "mqtt out",
+    "z": "agrosense",
+    "name": "farm01 AWS publish",
+    "topic": "",
+    "qos": "1",
+    "retain": "false",
+    "broker": "farm01-broker",
+    "x": 630,
+    "y": 100,
+    "wires": []
+  },
+  {
+    "id": "farm01-broker",
+    "type": "mqtt-broker",
+    "name": "farm01 AWS IoT",
+    "broker": "REPLACE_WITH_AWS_IOT_ENDPOINT",
+    "port": "8883",
+    "clientid": "farm01-sensor01",
+    "autoConnect": true,
+    "usetls": true,
+    "tls": "farm01-tls",
+    "protocolVersion": "4",
+    "keepalive": "60",
+    "cleansession": true
+  },
+  {
+    "id": "farm01-tls",
+    "type": "tls-config",
+    "name": "farm01 client TLS",
+    "verifyservercert": true
+  },
+  {
+    "id": "farm02-inject",
+    "type": "inject",
+    "z": "agrosense",
+    "name": "farm02 every 30 s",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "30",
+    "once": false,
+    "payloadType": "date",
+    "x": 160,
+    "y": 200,
+    "wires": [
+      [
+        "farm02-payload"
+      ]
+    ]
+  },
+  {
+    "id": "farm02-payload",
+    "type": "function",
+    "z": "agrosense",
+    "name": "Generate sensor reading",
+    "func": "msg.topic = \"agrosense/farm02/sensor01/telemetry\";\nmsg.payload = JSON.stringify({\n    sentAt: new Date().toISOString(),\n    temperatureC: Number((25 + Math.random() * 8).toFixed(1)),\n    soilMoisturePct: Number((20 + Math.random() * 20).toFixed(1)),\n    humidityPct: Number((50 + Math.random() * 25).toFixed(1))\n});\nreturn msg;",
+    "outputs": 1,
+    "x": 390,
+    "y": 200,
+    "wires": [
+      [
+        "farm02-mqtt",
+        "telemetry-debug"
+      ]
+    ]
+  },
+  {
+    "id": "farm02-mqtt",
+    "type": "mqtt out",
+    "z": "agrosense",
+    "name": "farm02 AWS publish",
+    "topic": "",
+    "qos": "1",
+    "retain": "false",
+    "broker": "farm02-broker",
+    "x": 630,
+    "y": 200,
+    "wires": []
+  },
+  {
+    "id": "farm02-broker",
+    "type": "mqtt-broker",
+    "name": "farm02 AWS IoT",
+    "broker": "REPLACE_WITH_AWS_IOT_ENDPOINT",
+    "port": "8883",
+    "clientid": "farm02-sensor01",
+    "autoConnect": true,
+    "usetls": true,
+    "tls": "farm02-tls",
+    "protocolVersion": "4",
+    "keepalive": "60",
+    "cleansession": true
+  },
+  {
+    "id": "farm02-tls",
+    "type": "tls-config",
+    "name": "farm02 client TLS",
+    "verifyservercert": true
+  },
+  {
+    "id": "telemetry-debug",
+    "type": "debug",
+    "z": "agrosense",
+    "name": "Generated JSON",
+    "active": true,
+    "tosidebar": true,
+    "complete": "payload",
+    "targetType": "msg",
+    "x": 630,
+    "y": 300,
+    "wires": []
+  }
+]

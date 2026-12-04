@@ -1,0 +1,213 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 9 0 R ]
+>>
+endobj
+4 0 obj
+<<
+/Length 4641
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.737255 .803922 .827451 RG
+n 46 46 m 549.2756 46 l S
+.258824 .352941 .407843 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 46 32 Tm (AgroSense Ltd.  /  Module 5) Tj T* ET
+BT 1 0 0 1 544.2716 32 Tm (1) Tj T* ET
+q
+1 0 0 1 52 761.8898 cm
+q
+.078431 .168627 .227451 rg
+BT 1 0 0 1 0 4 Tm /F2 24 Tf 28 TL (AgroSense development strategy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 722.8898 cm
+q
+BT 1 0 0 1 0 19.5 Tm 15 TL /F1 10.5 Tf .258824 .352941 .407843 rg (Module 5 / Network and IoT Solution) Tj  T* (Two-farm prototype deployed in AWS Asia Pacific \(Sydney\), ap-southeast-2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 695.8898 cm
+q
+.070588 .403922 .388235 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Deployment and acceptance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 621.8898 cm
+q
+.078431 .168627 .227451 rg
+BT 1 0 0 1 0 60 Tm /F1 10 Tf 14 TL (Run the two sensor simulators in Node-RED on a lab computer. Each simulated gateway connects to AWS IoT) Tj T* (Core over MQTT with TLS and publishes every 30 seconds. Deploy the IoT rule, Lambda function, DynamoDB) Tj T* (table, and CloudWatch metrics in the same AWS region. For field rollout, move the gateway to an on-site) Tj T* (device and use a bounded local queue with backoff so temporary internet outages do not immediately discard) Tj T* (readings.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 559.8898 cm
+q
+.078431 .168627 .227451 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (The lab verified both MQTT topics in AWS IoT Core, a direct Lambda test write, and subsequent DynamoDB) Tj T* (items from both live farm flows. The CloudWatch dashboard plotted sensor values, latency, and readings per) Tj T* (minute. For field acceptance, interrupt one gateway and confirm that its reporting count drops while the other) Tj T* (farm continues. Restore connectivity and verify that reporting resumes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 534.8898 cm
+q
+.070588 .403922 .388235 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Scalability and reliability) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 460.8898 cm
+q
+.078431 .168627 .227451 rg
+BT 1 0 0 1 0 60 Tm /F1 10 Tf 14 TL (Keep farm and device IDs in the MQTT topic and use a DynamoDB partition key per device with the send time) Tj T* (as the sort key. The table is on-demand for the pilot. Identical device and timestamp keys resolve to the same) Tj T* (item on repeat delivery. Track Lambda errors, rejected events, and ingestion latency as the fleet grows. For) Tj T* -0.121029 Tw (production, retain failed events for investigation and handle metric duplicates from MQTT delivery or processing) Tj T* 0 Tw (retries.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 435.8898 cm
+q
+.070588 .403922 .388235 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Security) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 361.8898 cm
+q
+.078431 .168627 .227451 rg
+BT 1 0 0 1 0 60 Tm /F1 10 Tf 14 TL (Issue one X.509 certificate per gateway, validate the AWS server certificate, and scope each IoT policy to its) Tj T* (client ID and exact publish topic. Limit the Lambda execution role to writes on AgroSenseReadings, logging,) Tj T* (and metric publishing in the AgroSense namespace. Use AWS-managed encryption at rest for the lab table.) Tj T* -0.003201 Tw (Store private keys outside source control, rotate them during operations, and revoke a gateway certificate if it is) Tj T* 0 Tw (lost or replaced.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 336.8898 cm
+q
+.070588 .403922 .388235 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Cost and operations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 276.8898 cm
+q
+.078431 .168627 .227451 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (Start with a 30-second interval and adjust sampling to farm decision needs. Use one-minute dashboard) Tj T* -0.039651 Tw (aggregation, set retention for logs and stored readings, and aggregate routine metrics by farm as device counts) Tj T* 0 Tw (rise. Review request, custom metric, and storage usage before increasing sample rates. Stop the simulator) Tj T* (when the demonstration is complete and retire the cloud resources after grading.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 251.8898 cm
+q
+.070588 .403922 .388235 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Interpreting latency and status) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 205.8898 cm
+q
+.078431 .168627 .227451 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (The dashboard measures time from gateway send to AWS IoT rule evaluation. Synchronize gateway clocks) Tj T* (before treating the value as network performance. Sustained gaps in readings per minute indicate missing) Tj T* (telemetry and can come from either gateway or cloud pipeline failures.) Tj T* ET
+Q
+Q
+ 
+
+q BT /F2 10 Tf .078 .169 .227 rg 1 0 0 1 52 115 Tm (Mohammad husain ajani) Tj ET
+BT /F1 9 Tf .071 .404 .388 rg 1 0 0 1 52 100 Tm (github.com/mohammadajani) Tj ET Q
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Author (\050anonymous\051)
+/CreationDate (D\07220261204131039\05305\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261204131039\05305\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (AgroSense Development Strategy)
+/Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 52 98 164 110 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057mohammadajani)
+>>
+/P 3 0 R
+>>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000359 00000 n 
+0000005052 00000 n 
+0000005093 00000 n 
+0000005200 00000 n 
+0000005312 00000 n 
+0000005649 00000 n 
+trailer
+<<
+/Size 10
+/Root 1 0 R
+/Info 8 0 R
+/ID [ <6a3902476e426f5b78fcac17547a3d61> <6a3902476e426f5b78fcac17547a3d61> ]
+>>
+startxref
+5821
+%%EOF

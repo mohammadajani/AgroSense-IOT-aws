@@ -1,0 +1,38 @@
+[
+  {
+    "deviceKey": "farm01#sensor01",
+    "sentAt": "2026-12-04T07:33:53.037+00:00",
+    "humidityPct": 52.7,
+    "latencyMs": 1645,
+    "receivedAtMs": 1796369634682,
+    "soilMoisturePct": 22.9,
+    "temperatureC": 30.6
+  },
+  {
+    "deviceKey": "farm01#sensor01",
+    "sentAt": "2026-12-04T07:34:23.042+00:00",
+    "humidityPct": 63.6,
+    "latencyMs": 1646,
+    "receivedAtMs": 1796369664688,
+    "soilMoisturePct": 38.1,
+    "temperatureC": 27.8
+  },
+  {
+    "deviceKey": "farm02#sensor01",
+    "sentAt": "2026-12-04T07:33:53.037+00:00",
+    "humidityPct": 50.3,
+    "latencyMs": 1645,
+    "receivedAtMs": 1796369634682,
+    "soilMoisturePct": 33.7,
+    "temperatureC": 32.6
+  },
+  {
+    "deviceKey": "farm02#sensor01",
+    "sentAt": "2026-12-04T07:34:23.042+00:00",
+    "humidityPct": 69.2,
+    "latencyMs": 1645,
+    "receivedAtMs": 1796369664687,
+    "soilMoisturePct": 31.6,
+    "temperatureC": 25.7
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {"farmId":"farm01","deviceId":"sensor01","event":"telemetry_received","sentAt":"2026-12-04T09:00:00.000Z","receivedAt":"2026-12-04T09:00:00.120Z","latencyMs":120},
+  {"farmId":"farm02","deviceId":"sensor01","event":"telemetry_received","sentAt":"2026-12-04T09:00:00.000Z","receivedAt":"2026-12-04T09:00:00.180Z","latencyMs":180},
+  {"farmId":"farm01","deviceId":"sensor01","event":"telemetry_received","sentAt":"2026-12-04T09:00:30.000Z","receivedAt":"2026-12-04T09:00:30.125Z","latencyMs":125},
+  {"farmId":"farm02","deviceId":"sensor01","event":"telemetry_received","sentAt":"2026-12-04T09:00:30.000Z","receivedAt":"2026-12-04T09:00:30.195Z","latencyMs":195},
+  {"farmId":"farm02","deviceId":"sensor01","event":"telemetry_stale","observedAt":"2026-12-04T09:02:00.195Z","lastReceivedAt":"2026-12-04T09:00:30.195Z","latencyMs":null}
+]
